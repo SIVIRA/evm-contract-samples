@@ -1,0 +1,16 @@
+version: "3"
+tasks:
+  deps:
+    cmds:
+      - pnpm install --frozen-lockfile
+  clean:
+    cmds:
+      - pnpm hardhat clean
+  test:
+    cmds:
+      - pnpm hardhat test {{ .APP_TEST_FLAGS }}
+  build:
+    deps:
+      - clean
+    cmds:
+      - pnpm hardhat build --no-tests
