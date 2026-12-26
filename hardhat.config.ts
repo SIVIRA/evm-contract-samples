@@ -2,7 +2,7 @@ import { defineConfig } from "hardhat/config";
 
 export default defineConfig({
   solidity: {
-    version: "0.8.38",
+    version: "0.8.39",
     settings: {
       viaIR: true,
     },

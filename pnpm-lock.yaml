@@ -192,8 +192,8 @@ importers:
         specifier: 24.0.6
         version: 24.0.6
       forge-std:
-        specifier: github:foundry-rs/forge-std#v1.17.0
-        version: https://codeload.github.com/foundry-rs/forge-std/tar.gz/f3dae6e6ee381f25eb6a246f7da9b85c91a68219
+        specifier: github:foundry-rs/forge-std#v1.18.0
+        version: https://codeload.github.com/foundry-rs/forge-std/tar.gz/429be6ed31a005436cf769b5919680a53d3cefac
       hardhat:
         specifier: 3.25.0
         version: 3.25.0
@@ -670,9 +670,9 @@ packages:
     resolution: {integrity: sha512-/vnng5tjhhCKynETvbDGPQi8hYr1owoZLZZTjQ9+xnTKC55Fhz1MQBo79O4vyaFI3kR8AfkN1BpLpGq8LGPkkQ==}
     engines: {node: '>=6.0.0'}
 
-  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/f3dae6e6ee381f25eb6a246f7da9b85c91a68219:
-    resolution: {gitHosted: true, integrity: sha512-kWTY+yO15MFwX8d4b4KhXEv7rJzNRRGToLJUoSvjYeDpv1Pq20Kd2HKhi3mtR6ABH9OvAt9MQN9l0rfyCfG/bQ==, tarball: https://codeload.github.com/foundry-rs/forge-std/tar.gz/f3dae6e6ee381f25eb6a246f7da9b85c91a68219}
-    version: 1.17.0
+  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/429be6ed31a005436cf769b5919680a53d3cefac:
+    resolution: {gitHosted: true, integrity: sha512-4s3oFLa0+Jq9wAiYg8lIuXJ0V/xlBTDeHqe3MXWUXYOn50DCjzZ4Rfg+HRhBBBMMW5doi2Wr1iId6U1TUdwFFQ==, tarball: https://codeload.github.com/foundry-rs/forge-std/tar.gz/429be6ed31a005436cf769b5919680a53d3cefac}
+    version: 1.18.0
 
   fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
@@ -1081,7 +1081,7 @@ snapshots:
 
   fast-equals@6.4.4: {}
 
-  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/f3dae6e6ee381f25eb6a246f7da9b85c91a68219: {}
+  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/429be6ed31a005436cf769b5919680a53d3cefac: {}
 
   fsevents@2.3.3:
     optional: true
