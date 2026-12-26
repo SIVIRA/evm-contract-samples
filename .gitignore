@@ -19,5 +19,5 @@
 # Hardhat coverage reports
 /coverage
 
-# Environment file for Claude Code
-claude.env
+# Environment file for coding agents
+agents.env
